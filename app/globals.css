@@ -119,10 +119,21 @@ body.lae-lock{overflow:hidden}
 
 /* owner tools: the section index is only sticky beside the editors on desktop; on phones it sits above them and must not overlay them */
 .lae-ai-aside{display:flex;flex-direction:column;gap:16px;position:static}
-@media (min-width: 1024px){.lae-ai-aside{position:sticky;top:20px}}
+@media (min-width: 1024px){.lae-ai-aside{position:sticky;top:148px;max-height:calc(100vh - 164px);overflow-y:auto}}
+.lae-ai-aside[hidden]{display:none}
+/* with no sidebar (Try it, Recent drafts) the content takes the full width */
+.lae-ai-aside[hidden] + div{grid-column:1 / -1}
+/* tabs under the site header, always in reach */
+.lae-ai-tabs{position:sticky;top:72px;z-index:40;display:flex;gap:6px;overflow-x:auto;background:#fff;border:1px solid #E1E8F0;border-radius:14px;padding:6px;margin-bottom:20px;box-shadow:0 8px 20px rgba(8,30,55,.08)}
+.lae-ai-tab{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border:0;border-radius:10px;padding:11px 18px;background:none;color:#14263A;font-family:var(--font-heading);font-weight:700;font-size:15px;cursor:pointer}
+.lae-ai-tab[aria-selected="true"]{background:#1279BF;color:#fff}
+.lae-ai-count{font-size:12px;background:#EAF7DC;color:#386A0A;border-radius:999px;padding:1px 7px}
 /* "Save all" bar: above the site's fixed Call/Quote bar on phones */
 .lae-ai-savebar{position:sticky;bottom:92px;margin-top:24px;display:flex;justify-content:flex-start;pointer-events:none;z-index:90}
 @media (min-width: 1024px){.lae-ai-savebar{bottom:12px;justify-content:center}}
 /* wide price tables scroll sideways inside the editor instead of squeezing on phones */
 .lae-rte{overflow-x:auto}
 .lae-rte table{table-layout:auto;min-width:560px}
+/* phones: every tab visible, and no section list (the closed sections already are one) */
+@media (max-width: 639px){.lae-ai-tabs{flex-wrap:wrap}.lae-ai-tab{padding:9px 11px;font-size:14px}}
+@media (max-width: 1023px){.lae-ai-aside nav{display:none !important}}
