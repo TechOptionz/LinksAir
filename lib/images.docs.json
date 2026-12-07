@@ -131,6 +131,36 @@
     "h": 883,
     "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsAA4BaJYwAAubp2u6AAP7075xKVem0bjKDeG6UkS/53fmCShEFE7zFZlQ0poC2L7pGO8L9TwAA"
   },
+  "docs/cand-g02-4.jpg": {
+    "name": "cand-g02-4.f7781322.webp",
+    "w": 1280,
+    "h": 800,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAoAA4BaJYwAAubTYhmkAAD+8jRJ79Wh+ufnbYXUaHVcToOJ4ptVcKaMG0WLwx5h+AAA"
+  },
+  "docs/cand-g03-10.jpg": {
+    "name": "cand-g03-10.fb73e428.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAQCdASoQAAsAA4BaJZQAAlDyj4AA/uDXXWNDGNS4xpv+0zhvVPQDvUPpJsWXxwVKZg4IJBnn/BfxG9Yc6idoKoLNWNXI3CtXvGlt6dAAAA=="
+  },
+  "docs/cand-g03-11.jpg": {
+    "name": "cand-g03-11.44e59623.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJZACdAEVq8yGjQAAAP7GB6YZ4gBy2RQ3HlSCwaJwTceb/D0pR3RweBc/Oos3eAhhgTGImB3bV68SQAA="
+  },
+  "docs/cand-g03-12.jpg": {
+    "name": "cand-g03-12.db7c9099.webp",
+    "w": 1400,
+    "h": 787,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAkAA4BaJbACdADiRB673kAA/vK0kpENwaeUWZboGZqfKD8LYBEPfg1iV/H28rW6kBOdx0jTtNHUuj8SJg82HtP5aXrcAAA="
+  },
+  "docs/cand-g03-13.jpg": {
+    "name": "cand-g03-13.0460e1d0.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJQBOgBxuTrhXTAAA/ub8FSJiCq9J0eTv+OfzXElEB1orT/F/oxzcg7EhZWRoGZw0IrYH8aOm5WSDTttQOCBkG0itgROM26omVfqfLpOKRa0TAAA="
+  },
   "docs/cand-g03-7.jpg": {
     "name": "cand-g03-7.1c971aec.webp",
     "w": 1400,
@@ -142,6 +172,12 @@
     "w": 1400,
     "h": 995,
     "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAsAA4BaJQBYdiKxjHu3jwAA/oiI/qKmmWRPgSk3VcXt0CPPHfbOY8uo2v9S8r6Qge3V/OjVoDcgLSQHDEZ+H/OTDxGyGnjkZcziaxrhuRaXasAAAA=="
+  },
+  "docs/cand-g03-9.jpg": {
+    "name": "cand-g03-9.b7c9d395.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsAA4BaJaQAAtzJEMGRYAAA/uAGMRR60PmNLdqFIrzPKMlCNeOstwBd11tEsmhKXl4SN70AAA=="
   },
   "docs/cand-g05-1.jpg": {
     "name": "cand-g05-1.cc55960e.webp",
@@ -160,6 +196,12 @@
     "w": 1400,
     "h": 2100,
     "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoQABgAPu1kqU2ppaQiMAgBMB2JbACdMoR3N6SAB/kncAAA9wQP6VUhqp2nYSYIktxL0Li1hSOeGBPqYKbPc5PF1m5IVmRNqhsVEq0mwGCaKDa67sFSlYcwtKmn5WT7tG4Oxkbg0AA="
+  },
+  "docs/cand-g05-4.jpg": {
+    "name": "cand-g05-4.1760a10d.webp",
+    "w": 1400,
+    "h": 1627,
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoQABMAPu1iqU2ppaOiMAgBMB2JZgCdOUAlAHdLJQPvEqVXGAsAAP6+C1hEBJhT9+T0cwRP0FFPV41UMbtOa+0IJAWkggNN1HCzxoOHIbKdENerqgY6RChIsDCV/JkY1F0DEFvRr1N+Z5kjktTfzHjGYWPrjd3bVhyTQ2p4Ax77DuZ5C6v8aTKm/JvQAA=="
   },
   "docs/cand-g06-1.jpg": {
     "name": "cand-g06-1.7675cdb3.webp",
@@ -395,6 +437,18 @@
     "h": 935,
     "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJYgCdADdGseYJUAA/fs3f01YYOMPEEpbCaBBdP+VyKwHE4EUBeNxPE1nlOXJdAA="
   },
+  "docs/cand-g16-3.jpg": {
+    "name": "cand-g16-3.a436b2c0.webp",
+    "w": 1400,
+    "h": 931,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJZwAAmeIdihAwAD41jgjzHaGLEFrfhrIdyuA8p2nqDSlz0s3ISDUORo310bBc5qIz+2RwBYs5o1heY8SofPGYrvkHXDZAAA="
+  },
+  "docs/cand-g16-4.jpg": {
+    "name": "cand-g16-4.39bda14b.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJZwAAu0ahfZRRoAA/vJkcaKJiuVhWzX6i8gW5fji3ZlGtqV9Yue1a/5l2eiGRXtbJbhr54xBSOUdMJanYXuNYQXiuqIqsPIAAA=="
+  },
   "docs/cand-g17-1.jpg": {
     "name": "cand-g17-1.2f263e31.webp",
     "w": 1400,
@@ -461,6 +515,18 @@
     "h": 960,
     "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJYgCdAEO48Rua0AA/vhNC9mfM/Gbmx63nXsDyMzDjBB/72AQfbDn1DePBXRz/RKUzVzNVJJHui4eJ8AAAA=="
   },
+  "docs/cand-g19-5.jpg": {
+    "name": "cand-g19-5.0c8382b9.webp",
+    "w": 1400,
+    "h": 935,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAQCdASoQAAsAA4BaJYwCw7DN6ThgAPwulQ+3NphJ/Btb/HCQfbLZ2Z8Pi/buSDNBc7FzPnTdyTdEf6Dd7M436OBTTz+C2zYGVtO2MMHqO0ug0ewGgAAA"
+  },
+  "docs/cand-g19-6.jpg": {
+    "name": "cand-g19-6.ec73ed57.webp",
+    "w": 1400,
+    "h": 931,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdADwUOuPoqBgAP7smIdNGc26ayP9c6aJAPGzGNEMKtkYIPGczDjz8SJS5jRlawMGxtAM/7JrpCwMTQNKTPi9S1VInvtUBKqvcbVwAA=="
+  },
   "docs/cand-g20-1.jpg": {
     "name": "cand-g20-1.874278d1.webp",
     "w": 1400,
@@ -526,6 +592,24 @@
     "w": 1280,
     "h": 960,
     "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwAA4BaJZQC7AEG5mSnuC4A/q61MshnS1F7BrkXN9pQdJ63SKhIoXNEH3GyCf6FhqWPoGZ2kQgAAAA="
+  },
+  "docs/cand-g22-4.jpg": {
+    "name": "cand-g22-4.ac576da0.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAsAA4BaJQBOgBS0pbqAAP2Ta11cvfGdMOmMWFAq05zrzqWpixLwzT955Uu02alIql07Fwts3WKwig//BMgyDkmcfdfgAAA="
+  },
+  "docs/cand-g22-5.jpg": {
+    "name": "cand-g22-5.41c26912.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJZACw7EfzvTevzJWAAD+4htnmucUfXFpOuWqjwYLYZ69SikzXggMwXRrfvAA1fV9WyZLlWZfXqZTI+7cvTpnKqMjAAAA"
+  },
+  "docs/cand-g22-6.jpg": {
+    "name": "cand-g22-6.accf60b8.webp",
+    "w": 1400,
+    "h": 935,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAsAA4BaJbACdAEenVDcprsAAP7wfiuccbmW7GLOBWGuY5svy3mvvzyBNTswCOF/+1gy37NjMVaFLhLvzUY0INi/7mykSmHoAAAA"
   },
   "docs/cctv-camera-installation-1.png": {
     "name": "cctv-camera-installation-1.4143a02e.webp",

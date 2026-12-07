@@ -37,6 +37,8 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/EV-Charger.png',
     'docs/cand-g16-1.jpg',
     'docs/cand-g16-2.jpg',
+    'docs/cand-g16-3.jpg',
+    'docs/cand-g16-4.jpg',
   ],
   '2024/09/Fan-Pic-04.jpg.webp': [
     '2024/09/Fan-Pic-04.jpg.webp',
@@ -76,6 +78,7 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/air-conditioning-installation-1.png',
     'docs/cand-g02-2.jpg',
     'docs/cand-g02-3.jpg',
+    'docs/cand-g02-4.jpg',
   ],
   'docs/back-to-back-installation-1.png': [
     'docs/back-to-back-installation-1.png',
@@ -86,6 +89,11 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/MHI-10kW-Open-scaled.jpg',
     'docs/cand-g03-7.jpg',
     'docs/cand-g03-8.jpg',
+    'docs/cand-g03-9.jpg',
+    'docs/cand-g03-10.jpg',
+    'docs/cand-g03-11.jpg',
+    'docs/cand-g03-12.jpg',
+    'docs/cand-g03-13.jpg',
   ],
   'docs/bathroom-exhaust-heater-installations-1.png': [
     'docs/bathroom-exhaust-heater-installations-1.png',
@@ -128,11 +136,14 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/cand-g19-2.jpg',
     'docs/cand-g19-3.jpg',
     'docs/cand-g19-4.jpg',
+    'docs/cand-g19-5.jpg',
+    'docs/cand-g19-6.jpg',
   ],
   'docs/design-and-construction-1.png': [
     'docs/design-and-construction-1.png',
     'docs/cand-g05-1.jpg',
     'docs/cand-g05-3.jpg',
+    'docs/cand-g05-4.jpg',
   ],
   'docs/downlights-1.png': [
     'docs/downlights-1.png',
@@ -175,6 +186,8 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
   'docs/ev-charger-installation-1.png': [
     'docs/ev-charger-installation-1.png',
     'docs/cand-g16-2.jpg',
+    'docs/cand-g16-3.jpg',
+    'docs/cand-g16-4.jpg',
   ],
   'docs/faq-1.png': [
     'docs/faq-1.png',
@@ -246,6 +259,9 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/cand-g22-1.jpg',
     'docs/cand-g22-2.jpg',
     'docs/cand-g22-3.jpg',
+    'docs/cand-g22-4.jpg',
+    'docs/cand-g22-5.jpg',
+    'docs/cand-g22-6.jpg',
   ],
   'docs/repair-installation-1.png': [
     'docs/repair-installation-1.png',
@@ -256,6 +272,11 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/Multihead-8Kw-scaled.jpg',
     'docs/cand-g03-7.jpg',
     'docs/cand-g03-8.jpg',
+    'docs/cand-g03-9.jpg',
+    'docs/cand-g03-10.jpg',
+    'docs/cand-g03-11.jpg',
+    'docs/cand-g03-12.jpg',
+    'docs/cand-g03-13.jpg',
   ],
   'docs/residential-electrician-1.png': [
     'docs/residential-electrician-1.png',
@@ -270,6 +291,8 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
   'docs/security-and-ev-1.png': [
     'docs/security-and-ev-1.png',
     'docs/cand-g16-1.jpg',
+    'docs/cand-g16-3.jpg',
+    'docs/cand-g16-4.jpg',
   ],
   'docs/security-camera-installation-1.png': [
     'docs/security-camera-installation-1.png',
@@ -282,11 +305,13 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/service-maintenance-1.png',
     'docs/cand-g02-2.jpg',
     'docs/cand-g02-3.jpg',
+    'docs/cand-g02-4.jpg',
   ],
   'docs/side-entry-installation-1.png': [
     'docs/side-entry-installation-1.png',
     'docs/cand-g02-1.jpg',
     'docs/cand-g02-3.jpg',
+    'docs/cand-g02-4.jpg',
   ],
   'docs/smoke-detector-installation-1.png': [
     'docs/smoke-detector-installation-1.png',
@@ -323,16 +348,21 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/cand-g22-1.jpg',
     'docs/cand-g22-2.jpg',
     'docs/cand-g22-3.jpg',
+    'docs/cand-g22-4.jpg',
+    'docs/cand-g22-5.jpg',
+    'docs/cand-g22-6.jpg',
   ],
   'docs/up-over-installation-1.png': [
     'docs/up-over-installation-1.png',
     'docs/cand-g02-1.jpg',
     'docs/cand-g02-2.jpg',
+    'docs/cand-g02-4.jpg',
   ],
   'docs/vrv-vrf-air-conditioning-1.png': [
     'docs/vrv-vrf-air-conditioning-1.png',
     'docs/cand-g05-2.jpg',
     'docs/cand-g05-3.jpg',
+    'docs/cand-g05-4.jpg',
   ],
 };
 
