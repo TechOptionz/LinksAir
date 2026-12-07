@@ -137,3 +137,6 @@ body.lae-lock{overflow:hidden}
 /* phones: every tab visible, and no section list (the closed sections already are one) */
 @media (max-width: 639px){.lae-ai-tabs{flex-wrap:wrap}.lae-ai-tab{padding:9px 11px;font-size:14px}}
 @media (max-width: 1023px){.lae-ai-aside nav{display:none !important}}
+
+/* TEMPORARY client image-choice carousel (components/ImageChoices.tsx) */
+.lae-choices::-webkit-scrollbar{display:none}

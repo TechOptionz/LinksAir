@@ -7,6 +7,8 @@ import {
 import { blur, img } from '@/lib/images';
 import QuoteButton from '@/components/QuoteButton';
 import { HeroQuoteForm } from '@/components/forms';
+import ImageChoices from '@/components/ImageChoices';
+import { choicesFor } from '@/lib/image-choices';
 
 const areaLabel = (s: string) => TITLES[s] || s.replace(/-/g, ' ').replace(/\b\w/g, (ch) => ch.toUpperCase());
 
@@ -60,14 +62,23 @@ export default function Home() {
           {PILLARS.map((p) => (
             <Link key={p.href} href={p.href} className="hv-lift" style={sx('background:#fff;border:1px solid #E1E8F0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:#14263A;transition:transform .2s,box-shadow .2s')}>
               <div style={sx('aspect-ratio:16/9;background:#DCE6EF;overflow:hidden;position:relative')}>
-                <Image
-                  src={p.img.src}
-                  alt={p.alt}
-                  fill
-                  {...blur(p.img)}
-                  sizes="(max-width: 859px) 100vw, (max-width: 1220px) 33vw, 393px"
-                  style={sx('object-fit:cover')}
-                />
+                {choicesFor(`pillar:${p.href}`) ? (
+                  <ImageChoices
+                    images={choicesFor(`pillar:${p.href}`)!.map(img)}
+                    alt={p.alt}
+                    label={p.title.replace(/ Services$/, '')}
+                    sizes="(max-width: 859px) 100vw, (max-width: 1220px) 33vw, 393px"
+                  />
+                ) : (
+                  <Image
+                    src={p.img.src}
+                    alt={p.alt}
+                    fill
+                    {...blur(p.img)}
+                    sizes="(max-width: 859px) 100vw, (max-width: 1220px) 33vw, 393px"
+                    style={sx('object-fit:cover')}
+                  />
+                )}
               </div>
               <div style={sx('padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1')}>
                 <h3 style={sx('font-size:23px;font-weight:700')}>{p.title}</h3>
@@ -178,15 +189,25 @@ export default function Home() {
         <div className="lae-gallery">
           {GALLERY.map(([s, a]) => (
             <figure key={s} style={sx('margin:0;aspect-ratio:1;border-radius:12px;overflow:hidden;background:#DCE6EF;position:relative')}>
-              <Image
-                src={img(s).src}
-                alt={a}
-                fill
-                {...blur(img(s))}
-                sizes="(max-width: 599px) 50vw, (max-width: 1023px) 25vw, 190px"
-                style={sx('object-fit:cover')}
-              />
-              <figcaption style={sx('position:absolute;left:0;right:0;bottom:0;padding:8px 10px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(14,42,71,.8))')}>{a}</figcaption>
+              {choicesFor(s) ? (
+                <ImageChoices
+                  images={choicesFor(s)!.map(img)}
+                  alt={a}
+                  label={a}
+                  compact
+                  sizes="(max-width: 599px) 50vw, (max-width: 1023px) 25vw, 190px"
+                />
+              ) : (
+                <Image
+                  src={img(s).src}
+                  alt={a}
+                  fill
+                  {...blur(img(s))}
+                  sizes="(max-width: 599px) 50vw, (max-width: 1023px) 25vw, 190px"
+                  style={sx('object-fit:cover')}
+                />
+              )}
+              <figcaption style={sx('position:absolute;z-index:1;pointer-events:none;left:0;right:0;bottom:0;padding:8px 10px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(14,42,71,.8))')}>{a}</figcaption>
             </figure>
           ))}
         </div>
