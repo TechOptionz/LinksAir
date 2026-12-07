@@ -62,9 +62,9 @@ export default function Home() {
           {PILLARS.map((p) => (
             <Link key={p.href} href={p.href} className="hv-lift" style={sx('background:#fff;border:1px solid #E1E8F0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:#14263A;transition:transform .2s,box-shadow .2s')}>
               <div style={sx('aspect-ratio:16/9;background:#DCE6EF;overflow:hidden;position:relative')}>
-                {choicesFor(`pillar:${p.href}`) ? (
+                {choicesFor(`docs${p.href}-1.png`) ? (
                   <ImageChoices
-                    images={choicesFor(`pillar:${p.href}`)!.map(img)}
+                    images={choicesFor(`docs${p.href}-1.png`)!.map(img)}
                     alt={p.alt}
                     label={p.title.replace(/ Services$/, '')}
                     sizes="(max-width: 859px) 100vw, (max-width: 1220px) 33vw, 393px"

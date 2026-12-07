@@ -11,8 +11,8 @@ import { sx } from '@/lib/sx';
  * the client can say which one they want. Swipe on touch, arrows on desktop.
  */
 export default function ImageChoices({
-  images, alt, sizes, label, compact = false,
-}: { images: Img[]; alt: string; sizes: string; label: string; compact?: boolean }) {
+  images, alt, sizes, label, compact = false, priority = false,
+}: { images: Img[]; alt: string; sizes: string; label: string; compact?: boolean; priority?: boolean }) {
   const strip = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
 
@@ -46,6 +46,7 @@ export default function ImageChoices({
               src={im.src}
               alt={`${alt} (option ${i + 1})`}
               fill
+              priority={priority && i === 0}
               sizes={sizes}
               {...(im.blurDataURL ? { placeholder: 'blur' as const, blurDataURL: im.blurDataURL } : {})}
               style={sx('object-fit:cover')}

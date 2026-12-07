@@ -146,6 +146,8 @@ export type ContentModel = {
   isThin: boolean;
   hasImg: boolean;
   img: Img | null;
+  /** manifest key of the hero image (lib/image-choices.ts is keyed by it) */
+  imgKey: string | null;
   imgAlt: string;
   hasParent: boolean;
   parentHref: string;
@@ -187,6 +189,7 @@ export function contentModel(slug: string): ContentModel {
     isThin: blocks.length < 6,
     hasImg: !!imgKey,
     img: imgKey ? asset(imgKey) : null,
+    imgKey: imgKey || null,
     imgAlt: (src.images && src.images[0]) || titleOf(src),
     hasParent: !!parent,
     parentHref: parent ? parent.item.href : '',
