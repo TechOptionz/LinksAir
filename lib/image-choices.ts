@@ -19,6 +19,7 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/Ducted-outdoor.jpg',
     '2024/09/15.jpg',
     '2024/09/20210804_185147-scaled.jpg',
+    'docs/cand-g04-5.jpg',
   ],
   '2024/09/Cooktop.png': [
     '2024/09/Cooktop.png',
@@ -32,6 +33,7 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/Ducted-outdoor.jpg',
     '2024/09/15.jpg',
     '2024/09/20210804_185147-scaled.jpg',
+    'docs/cand-g04-5.jpg',
   ],
   '2024/09/EV-Charger.png': [
     '2024/09/EV-Charger.png',
@@ -64,6 +66,11 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/cand-g07-3.jpg',
     'docs/cand-g07-4.jpg',
     'docs/cand-g07-5.jpg',
+  ],
+  'docs/about-us-1.png': [
+    'docs/about-us-1.png',
+    'docs/cand-g21-1.jpg',
+    'docs/cand-g21-2.jpg',
   ],
   'docs/ac-services-1.png': [
     'docs/ac-services-1.png',
@@ -99,6 +106,8 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/bathroom-exhaust-heater-installations-1.png',
     'docs/cand-g14-1.jpg',
     'docs/cand-g14-2.jpg',
+    'docs/cand-g14-3.jpg',
+    'docs/cand-g14-4.jpg',
   ],
   'docs/building-and-construction-1.png': [
     'docs/building-and-construction-1.png',
@@ -121,6 +130,8 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/ceiling-exhaust-fans-1.png',
     'docs/cand-g14-1.jpg',
     'docs/cand-g14-2.jpg',
+    'docs/cand-g14-3.jpg',
+    'docs/cand-g14-4.jpg',
   ],
   'docs/ceiling-fan-installation-1.png': [
     'docs/ceiling-fan-installation-1.png',
@@ -158,6 +169,7 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/Ducted-outdoor.jpg',
     '2024/09/15.jpg',
     '2024/09/20210804_185147-scaled.jpg',
+    'docs/cand-g04-5.jpg',
   ],
   'docs/ducted-multi-zone-air-conditioning-1.png': [
     'docs/ducted-multi-zone-air-conditioning-1.png',
@@ -165,6 +177,7 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     '2024/09/Ducted-outdoor.jpg',
     '2024/09/15.jpg',
     '2024/09/20210804_185147-scaled.jpg',
+    'docs/cand-g04-5.jpg',
   ],
   'docs/electrical-services-1.png': [
     'docs/electrical-services-1.png',
@@ -287,6 +300,11 @@ export const IMAGE_CHOICES: Record<string, string[]> = {
     'docs/cand-g06-6.jpg',
     'docs/cand-g06-7.jpg',
     'docs/cand-g06-8.jpg',
+  ],
+  'docs/reviews-1.png': [
+    'docs/reviews-1.png',
+    'docs/cand-g21-1.jpg',
+    'docs/cand-g21-2.jpg',
   ],
   'docs/security-and-ev-1.png': [
     'docs/security-and-ev-1.png',

@@ -179,6 +179,12 @@
     "h": 933,
     "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsAA4BaJaQAAtzJEMGRYAAA/uAGMRR60PmNLdqFIrzPKMlCNeOstwBd11tEsmhKXl4SN70AAA=="
   },
+  "docs/cand-g04-5.jpg": {
+    "name": "cand-g04-5.bd75d060.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsAA4BaJYwC7ADHXXAz+ZAAAP615CW+kxdk9RgpvmauZIkL64X6+BCix+bs7BBgRMOn+kG2Uh2wAAA="
+  },
   "docs/cand-g05-1.jpg": {
     "name": "cand-g05-1.cc55960e.webp",
     "w": 1400,
@@ -401,6 +407,18 @@
     "h": 2100,
     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC7ACHc9T/IPPIY6G1lQAD+4WhWvyom3D9lfLupLRBhD8/HTmEGqNBqypiuYO9cmEGFuPfeEwi1yz7diQ4jdJqyrxZgM6X8M0tigAA="
   },
+  "docs/cand-g14-3.jpg": {
+    "name": "cand-g14-3.ed174932.webp",
+    "w": 1400,
+    "h": 1050,
+    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAwAA4BaJZwAAsZ8B1HYAP7fifpb9dDQJ38+HWbiqACtzwO3yGVlTnBp6AAA"
+  },
+  "docs/cand-g14-4.jpg": {
+    "name": "cand-g14-4.41f65f26.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsAA4BaJZQAAq+bLsOB4gAA/usWScAQyYmn4btJBYC0RTGfGn3t5h6VQwIvuQ5VMN1ENM/53mMFwAA="
+  },
   "docs/cand-g15-1.jpg": {
     "name": "cand-g15-1.632e3017.webp",
     "w": 1400,
@@ -574,6 +592,18 @@
     "w": 1400,
     "h": 786,
     "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAkAA4BaJaACdADPKPjrqBAA/llvt0Rk2I6z1Y/Gfy2ac+qkiYdcBLnrDpuVwrlVj4APvmXHB2G0JdHWgSyKKfFo8yBwf5VkJnOyaEAAAA=="
+  },
+  "docs/cand-g21-1.jpg": {
+    "name": "cand-g21-1.2c97b25d.webp",
+    "w": 1400,
+    "h": 934,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJYwC7ACytZOG9+AA/vVJbA5CvDNYF0ZAY4NGorawjiOiyJqo806t2RWcYJZHF+K4/vvyVm9uboB6TVrbumuuHKNUPMgCnpRgmwAA"
+  },
+  "docs/cand-g21-2.jpg": {
+    "name": "cand-g21-2.abd9938c.webp",
+    "w": 1400,
+    "h": 933,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAsAA4BaJZACdAYt9We0qWJ7QAD+kafy1saHGGGuKg6EtfornFqDRIbNYw036ESZVYiOwee1BCHHb22qZV06yqJhasPzdSXjMwSj1rawNh4DaAbilJcbnZrqq04lgAA="
   },
   "docs/cand-g22-1.jpg": {
     "name": "cand-g22-1.5476f74c.webp",
