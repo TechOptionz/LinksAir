@@ -1,5 +1,4 @@
 import raw from '@/data/site-content.json';
-import blogTopics from '@/data/blog-topics.json';
 import { img as asset, type Img } from './images';
 import { AREAS, NAV, c, type NavChild, type NavGroup, type NavItem } from './site';
 
@@ -233,22 +232,6 @@ function blogDates(): Record<string, string> {
   return dates;
 }
 
-/** Service page a post is about (data/blog-topics.json: first title match wins). */
-export function postTopic(post: Entry): string {
-  const hit = (blogTopics.rules as [string, string][]).find(([re]) => new RegExp(re, 'i').test(post.title));
-  return hit ? hit[1] : blogTopics.fallback;
-}
-
-/** Manifest key of a post's hero: its own `hero`, else its topic page's hero. */
-export function postHeroKey(post: Entry): string {
-  if (post.hero) return post.hero;
-  const topic = postTopic(post);
-  return getPage(topic)?.hero || IMGS[topic] || `docs/${topic}-1.png`;
-}
-
-/** Key a post's photo choices are listed under in lib/image-choices.ts. */
-export const postChoiceKey = (post: Entry) => `blog/${post.slug}`;
-
 export function postCards() {
   const dates = blogDates();
   return posts.map((p) => {
@@ -258,8 +241,6 @@ export function postCards() {
     return {
       title: p.title,
       href: '/blog/' + p.slug,
-      imgKey: postHeroKey(p),
-      choiceKey: postChoiceKey(p),
       excerpt: fp ? fp.text!.slice(0, 140).replace(/\s\S*$/, '') + '…' : '',
       date: d ? new Date(d).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' }) : '',
       tag,
