@@ -2,7 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { sx } from '@/lib/sx';
-import { getPost, postDate, posts, shape } from '@/lib/content';
+import Image from 'next/image';
+import { getPost, postChoiceKey, postDate, postHeroKey, posts, shape } from '@/lib/content';
+import { blur, img } from '@/lib/images';
+import { choicesFor } from '@/lib/image-choices';
+import ImageChoices from '@/components/ImageChoices';
 import QuoteButton from '@/components/QuoteButton';
 import Blocks from '@/components/Blocks';
 
@@ -23,6 +27,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) notFound();
   const date = postDate(post);
+  const hero = img(postHeroKey(post));
+  const choices = choicesFor(postChoiceKey(post));
+  const alt = (post.images && post.images[0]) || post.title;
   return (
     <article>
       <section style={sx('background:#1279BF;color:#fff')}>
@@ -35,6 +42,13 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         </div>
       </section>
       <div style={sx('max-width:860px;margin:0 auto;padding:clamp(32px,5vw,64px) 20px;display:flex;flex-direction:column;gap:18px;font-size:17.5px;color:#2B3F55')}>
+        <figure style={sx('margin:0 0 8px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#DCE6EF;position:relative;box-shadow:0 18px 44px rgba(8,30,55,.16)')}>
+          {choices ? (
+            <ImageChoices images={choices.map(img)} alt={alt} label="Blog photo" priority sizes="(max-width: 899px) 100vw, 820px" />
+          ) : (
+            <Image src={hero.src} alt={alt} fill priority {...blur(hero)} sizes="(max-width: 899px) 100vw, 820px" style={sx('object-fit:cover')} />
+          )}
+        </figure>
         <Blocks blocks={shape(post.blocks)} variant="post" />
         <div style={sx('margin-top:20px;background:#1279BF;color:#fff;border-radius:18px;padding:26px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px')}>
           <div>
